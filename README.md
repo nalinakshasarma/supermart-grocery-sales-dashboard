@@ -5,6 +5,10 @@ This project focuses on analysing supermarket retail sales data using Microsoft 
 
 The analysis provides business insights to support data-driven decision-making and identify opportunities for improving sales and profitability.
 
+## Dashboard Preview
+
+![Supermart Grocery Sales Dashboard](Supermart-Dashboard.png)
+
 ## Dataset Overview
 - **Records:** 9,994
 - **Data Type:** Supermarket Retail Sales
