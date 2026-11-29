@@ -16,7 +16,7 @@ The analysis provides business insights to support data-driven decision-making a
 - **Date Range:** 2015-2018
 - **Key Fields:** Order ID, Customer Name, Order Date, City, State, Category, Sub-Category, Region, Sales Value, Discount Percent, and Profit Value.
 
-## Tools & Techniques Used
+## Tools & Techniques 
 - Microsoft Excel 2019
 - Data Cleaning and Preparation
 - Excel Tables
