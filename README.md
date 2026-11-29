@@ -59,7 +59,7 @@ The analysis provides business insights to support data-driven decision-making a
 
 ## Dashboard Preview
 
-![Supermart Grocery Sales Dashboard](Supermart-Dashboard.png)
+![Supermart Grocery Sales Dashboard](screenshots/Supermart-Dashboard.png)
 
 ## Dashboard Features
 - Interactive dashboard with KPI cards.
